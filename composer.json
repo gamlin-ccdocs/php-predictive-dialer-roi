@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/predictive-dialer-roi",
+    "description": "Predictive Dialer ROI",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "predictive",
+        "dialer",
+        "roi"
+    ],
+    "homepage": "https://vicistack.com/blog/predictive-dialer-roi/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\PredictiveDialerRoi\\": "src/"
+        }
+    }
+}
